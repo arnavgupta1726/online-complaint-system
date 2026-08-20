@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Complaint Status</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <nav>
+
+        <div class="logo">
+            Complaint Management System
+        </div>
+
+        <div class="nav-links">
+
+            <a href="home.html">Home</a>
+
+            <a href="complaint.html">Submit Complaint</a>
+
+            <a href="status.html">Complaint Status</a>
+
+            <a href="about.html">About</a>
+
+            <a href="index.html">Logout</a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Status Section -->
+
+    <div class="container">
+
+        <h2>Track Complaint</h2>
+
+        <form id="statusForm">
+
+            <label>Complaint ID</label>
+
+            <input
+                type="text"
+                id="complaintId"
+                placeholder="Example: CMP1234">
+
+            <button type="submit">
+                Check Status
+            </button>
+
+        </form>
+
+
+        <div id="statusResult"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,267 @@
+/* GENERAL PAGE*/
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: whitesmoke;
+    color: rgb(20, 20, 20);
+}
+
+
+/* NAVIGATION BAR */
+nav {
+    background-color: navy;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 50PX;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* REGISTER AND LOGIN*/
+.container {
+    width: 500px;
+    margin: 50px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px lightgray;
+}
+
+.container h1 {
+    text-align: center;
+    color: navy;
+    font-size: 25px;
+}
+
+.container h2 {
+    text-align: center;
+    color: navy;
+    margin-bottom: 25px;
+}
+
+/*FORM*/
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+
+form label {
+    margin-top: 10px;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 11px;
+    border: 2px solid lightgray;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+form textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+/*BUTTON*/
+button {
+    background-color: rgb(4, 84, 110);
+    color: white;
+    border: none;
+    padding: 12px;
+    margin-top: 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: darkblue;
+}
+
+.container a {
+    color: navy;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.container a:hover {
+    text-decoration: underline;
+}
+
+/*HOME PAGE*/
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: white
+}
+.hero h1 {
+    font-size: 40px;
+    color: navy;
+}
+
+.hero p {
+    font-size: 20px;
+    color: gray;
+}
+
+.hero a {
+    text-decoration: none;
+}
+
+.hero button {
+    width: 200px;
+}
+
+/*FEATURES*/
+.features {
+    padding: 40px 50px;
+    text-align: center;
+}
+
+.features h2 {
+    color: navy;
+}
+
+.feature-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.feature-box {
+    background-color: white;
+    width: 280px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px lightgray;
+    transition: 0.3s;
+}
+
+.feature-box:hover {
+    transform:translateY (-10px);
+    box-shadow: 0 8px 20px gray;
+}
+
+.feature-box h3 {
+    color: navy;
+}
+
+.feature-box p {
+    color: gray;
+    line-height: 1.5;
+}
+
+#complaintResult,
+#statusResult {
+    background-color: white;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px lightgray;
+}
+
+/*COMPLAINT AND RESULT*/
+#complaintResult p,
+#statusResult p {
+    text-align: left;
+    font-size: 16px;
+}
+
+/*ABOUT PAGE*/
+.about-container {
+    width: 800px;
+    max-width: 90%;
+    margin: 50px auto;
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px lightgray;
+}
+
+.about-container h1,
+.about-container h2 {
+    color: navy;
+}
+
+.about-container p,
+.about-container li {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* ADMIN DASHBOARD */
+
+.dashboard {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px lightgray;
+}
+
+.dashboard h1 {
+    color: navy;
+    text-align: center;
+}
+
+.dashboard > p {
+    text-align: center;
+    color: gray;
+}
+
+.admin-card {
+    border: 1px solid lightgray;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.admin-card h3 {
+    color: navy;
+}
+
+.admin-card p {
+    text-align: left;
+}
+
+.admin-card select {
+    padding: 10px;
+    width: 200px;
+}
+
+.admin-card button {
+    margin-left: 10px;
+}
